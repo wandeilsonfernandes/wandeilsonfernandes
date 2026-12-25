@@ -2,7 +2,6 @@
 
 ---
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Roboto&duration=4000&pause=400&color=00FF00&background=000000&center=true&vCenter=true&width=435&lines=Eu+sou+Wandeilson+Fernandes+%F0%9F%91%BB;Desenvolvedor+Full-Stack+%F0%9F%9A%80;Cientista+da+Computa%C3%A7%C3%A3o+%F0%9F%A4%96;Ethical+Hacker+%7C+Pentester+%F0%9F%9B%A1%EF%B8%8F)](https://git.io/typing-svg)
   
 ---
   <img src="https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExeTF5YXliNmE3cnE0OG43andweWd6YXhlN29vdHkwN2xqcmRpOXVndiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/MC6eSuC3yypCU/giphy.webp" alt="GIF animada divertida">
